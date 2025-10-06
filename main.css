@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+/* Custom props */
+:root {
+	--striking-color: white;
+}
+
+/* Global */
+html {
+	height: 100%;
+	box-sizing: border-box;
+	scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: inherit;
+}
+
+body {
+	height: 100%;
+	font-family: 'Rubik', 'Arial', sans-serif;
+	background-color: var(--striking-color);
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 24px;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+/* Container */
+.container {
+	width: 100%;
+	max-width: 800px;
+	padding-left: 15px;
+	padding-right: 15px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.alert {
+	bottom: 25px;
+	right: 25px;
+}
+
+.event-wrapper {
+	padding: 5px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.event-item {
+	padding-top: 1px;
+	padding-bottom: 1px;
+}
+
+.delete-btn {
+	display: none;
+	border: 0;
+	background-color: transparent;
+}
+
+.event-wrapper:hover {
+	background-color: #e6e6e6;
+}
+
+.event-wrapper:hover .delete-btn {
+	display: block;
+}
